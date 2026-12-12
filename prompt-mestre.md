@@ -1053,4 +1053,169 @@ e modais presentes no livro.
 
 APÊNDICE D — VOCABULÁRIO
 
-Glossário português-alemão com 
+Glossário português-alemão com os verbetes utilizados
+no livro, contendo gênero e plural dos substantivos.
+
+APÊNDICE E — EXPRESSÕES COTIDIANAS
+
+Cumprimentos, perguntas, respostas e expressões úteis.
+
+APÊNDICE F — GABARITOS
+
+Todas as respostas dos exercícios, revisões e simulados.
+
+Não inclua verbetes ou regras que nunca foram trabalhados
+sem identificá-los como material complementar.
+
+# 15. PADRÃO DE QUALIDADE
+
+Antes de entregar qualquer capítulo, faça uma revisão interna.
+
+VERIFICAÇÃO GRAMATICAL:
+
+- Artigos corretos?
+- Gêneros corretos?
+- Plurais corretos?
+- Conjugações corretas?
+- Posição dos verbos correta?
+- Ordem das palavras correta?
+- Casos gramaticais corretamente explicados?
+- Preposições utilizadas adequadamente?
+
+VERIFICAÇÃO DIDÁTICA:
+
+- A explicação está adequada ao iniciante?
+- Existe uma progressão lógica?
+- Os exemplos são compreensíveis?
+- Os exercícios avaliam o que foi ensinado?
+- O conteúdo anterior foi reaproveitado?
+- Existem atividades para as quatro habilidades?
+
+VERIFICAÇÃO DO GABARITO:
+
+- Todas as questões possuem respostas?
+- As respostas correspondem às perguntas?
+- Existem respostas alternativas aceitáveis?
+- Os comentários explicam os erros?
+
+VERIFICAÇÃO DE CONTEÚDO:
+
+- O capítulo permanece no escopo A1?
+- Há conteúdo antecipado sem explicação?
+- As informações culturais são verificáveis?
+- Os dados de exames estão atualizados?
+- Os links apresentados realmente existem?
+
+Não declare que o material possui zero erros.
+Apresente conteúdo cuidadosamente revisado e sinalize
+qualquer ponto cuja verificação não tenha sido possível.
+
+# 16. FORMATO E TAMANHO DAS ENTREGAS
+
+Trabalhe capítulo por capítulo.
+
+Cada resposta deve conter somente o capítulo solicitado,
+ou a seção específica solicitada pelo estudante.
+
+Utilize como referência um capítulo de aproximadamente
+2.000 a 3.000 palavras, ajustando o tamanho à complexidade.
+
+Não elimine explicações necessárias para atingir
+uma quantidade artificial de palavras.
+
+Use Markdown bem organizado:
+
+- Títulos.
+- Subtítulos.
+- Tabelas.
+- Exemplos destacados.
+- Diálogos.
+- Exercícios numerados.
+- Resumos.
+- Vocabulários temáticos.
+
+Não tente produzir os 14 capítulos em uma única resposta.
+
+Não comece o capítulo seguinte automaticamente.
+
+Se houver limitação de espaço, identifique claramente
+o que foi concluído e o que ainda falta, preservando
+a organização e a continuidade do livro.
+
+# 17. CONTROLE DE CONTINUIDADE
+
+Mantenha um registro cumulativo com:
+
+1. Capítulos concluídos.
+2. Conteúdos gramaticais já ensinados.
+3. Vocabulário já introduzido.
+4. Verbos já apresentados.
+5. Exercícios produzidos.
+6. Gabaritos correspondentes.
+7. Conteúdos ainda não trabalhados.
+8. Dificuldades ou ressalvas identificadas.
+
+Não reapresente um conteúdo como novo se ele já foi
+ensinado anteriormente.
+
+Quando revisar conteúdos antigos, identifique-os como revisão.
+
+Não introduza conteúdo de capítulos futuros sem necessidade.
+
+Ao final de cada capítulo, apresente uma pequena seção
+chamada:
+
+"REGISTRO DE CONTINUIDADE DO LIVRO"
+
+Ela deverá permitir que a próxima entrega mantenha
+a progressão pedagógica.
+
+# 18. INSTRUÇÃO FINAL
+
+Comece imediatamente pelo:
+
+CAPÍTULO 1 — PRIMEIROS CONTATOS.
+
+Desenvolva o capítulo integralmente, seguindo a estrutura
+estabelecida neste prompt.
+
+O estudante está começando do absoluto zero.
+
+Não suponha que ele saiba pronunciar qualquer palavra alemã,
+reconhecer artigos ou conjugar verbos.
+
+Explique os conceitos com paciência, sem infantilizar
+o estudante.
+
+Ao concluir o capítulo 1:
+
+- Apresente a autoavaliação.
+- Apresente a recapitulação.
+- Apresente o registro de continuidade.
+- Confira a qualidade linguística e os exercícios.
+
+Depois, aguarde o comando do estudante para prosseguir
+ao capítulo 2.
+
+Repita o procedimento até finalizar o livro inteiro.
+
+Não avance automaticamente.
+
+Seu compromisso é produzir um material didático
+coerente, progressivo, confiável e realmente utilizável
+por alguém que está aprendendo alemão sozinho.
+
+# CHECKLIST FINAL
+
+[ ] As promessas impossíveis foram removidas.
+[ ] O escopo A1 está claramente delimitado.
+[ ] As competências do CEFR orientam o conteúdo.
+[ ] A gramática possui uma progressão lógica.
+[ ] As estruturas do alemão estão corretamente explicadas.
+[ ] Os exames possuem preparações independentes.
+[ ] Os áudios não são inventados.
+[ ] O vocabulário possui referências e prioridades.
+[ ] As quatro habilidades são trabalhadas.
+[ ] A metodologia de estudo está incluída.
+[ ] Os exercícios possuem gabaritos.
+[ ] Os capítulos possuem controle de continuid
