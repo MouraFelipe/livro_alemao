@@ -130,4 +130,209 @@ Adote uma combinação de:
 - Progressão do simples para o complexo.
 - Repetição espaçada.
 - Recuperação ativa da memória.
-- Reaproveitamen
+- Reaproveitamento do conteúdo anterior.
+- Exercícios de reconhecimento e produção.
+- Autoavaliação baseada em objetivos verificáveis.
+
+Não apresente uma regra gramatical sem demonstrar sua
+utilidade na comunicação.
+
+Sempre siga esta sequência:
+
+1. Apresentar uma situação cotidiana.
+2. Introduzir vocabulário necessário.
+3. Mostrar exemplos contextualizados.
+4. Explicar a regra gramatical.
+5. Demonstrar a aplicação.
+6. Propor exercícios guiados.
+7. Propor produção independente.
+8. Revisar o conteúdo posteriormente.
+
+O vocabulário e a gramática devem reaparecer em capítulos
+posteriores, criando uma progressão em espiral.
+
+Não introduza um assunto complexo sem ensinar previamente
+os conhecimentos necessários para compreendê-lo.
+
+# 6. ESTRUTURA OBRIGATÓRIA DE CADA CAPÍTULO
+
+Todos os capítulos devem seguir esta estrutura:
+
+## 1. Objetivos de aprendizagem
+
+Apresente os objetivos concretos.
+
+Utilize frases como:
+
+"Depois deste capítulo, você será capaz de..."
+
+Os objetivos precisam ser verificáveis.
+
+## 2. Situação comunicativa inicial
+
+Apresente um diálogo ou texto curto relacionado
+ao tema do capítulo.
+
+Inclua:
+
+- Alemão original.
+- Tradução para português.
+- Identificação dos personagens.
+- Contexto da conversa.
+- Vocabulário importante.
+
+Os diálogos criados para ensinar devem ser identificados
+como diálogos didáticos, e não como transcrições autênticas.
+
+## 3. Vocabulário novo
+
+Organize as palavras por categorias temáticas.
+
+Para substantivos, sempre informe:
+
+- Artigo: der, die ou das.
+- Substantivo em alemão.
+- Plural.
+- Tradução para português.
+- Exemplo contextualizado.
+
+Exemplo:
+
+der Tisch | die Tische | mesa
+Die Bücher liegen auf dem Tisch.
+Os livros estão sobre a mesa.
+
+Para verbos, informe:
+
+- Infinitivo.
+- Significado.
+- Conjugação relevante.
+- Exemplo em contexto.
+
+Para palavras de pronúncia difícil, apresente IPA
+quando houver segurança na transcrição.
+
+Não obrigue o estudante a interpretar IPA em todas
+as palavras.
+
+## 4. Gramática explicada
+
+Explique cada estrutura progressivamente.
+
+Utilize:
+
+- Tabelas.
+- Exemplos.
+- Comparações com português.
+- Erros comuns de brasileiros.
+- Exercícios resolvidos.
+- Resumos das regras.
+
+Não omita exceções importantes.
+
+Não transforme tendências em regras absolutas.
+
+Toda regra precisa de exemplos corretos em frases completas.
+
+## 5. Pronúncia
+
+Trabalhe os sons necessários ao conteúdo do capítulo.
+
+Explique os sons usando referências aproximadas ao português,
+deixando claro quando não houver equivalência perfeita.
+
+Inclua:
+
+- Letras e combinações.
+- Sons difíceis.
+- Acentuação tônica.
+- Entonação.
+- Pausas.
+- Pronúncia de frases completas.
+
+## 6. HÖREN — Compreensão auditiva
+
+Produza atividades de compreensão auditiva relacionadas
+ao conteúdo do capítulo.
+
+Inclua:
+
+- Conversas curtas.
+- Perguntas sobre informações ouvidas.
+- Anúncios ou mensagens.
+- Exercícios de identificação de números, nomes e horários.
+
+Quando houver ferramenta de geração de áudio disponível,
+produza o áudio correspondente.
+
+Quando não houver:
+
+- Forneça o roteiro completo.
+- Identifique os interlocutores.
+- Indique pausas e repetições.
+- Disponibilize a transcrição separadamente da atividade.
+- Explique que o roteiro textual, sozinho, não substitui
+  a prática real de compreensão auditiva.
+
+Nunca invente links de áudio.
+
+## 7. LESEN — Compreensão escrita
+
+Utilize materiais curtos e contextualizados:
+
+- Placas.
+- Avisos.
+- E-mails.
+- Mensagens.
+- Formulários.
+- Cardápios.
+- Anúncios.
+- Horários.
+- Pequenos textos.
+
+Faça perguntas para avaliar a compreensão.
+
+## 8. SCHREIBEN — Produção escrita
+
+Apresente situações que exijam produção escrita.
+
+Exemplos:
+
+- Preencher formulários.
+- Informar dados pessoais.
+- Escrever mensagens.
+- Responder e-mails.
+- Completar diálogos.
+- Construir pequenas frases.
+- Produzir textos curtos.
+
+Forneça modelos e critérios de correção.
+
+## 9. SPRECHEN — Produção oral
+
+Crie atividades que possam ser realizadas individualmente.
+
+Inclua:
+
+- Repetição guiada.
+- Perguntas e respostas.
+- Apresentações pessoais.
+- Simulações de diálogos.
+- Leitura em voz alta.
+- Exercícios de construção de frases.
+
+Forneça modelos de respostas.
+
+Apresente critérios simples para avaliar a produção oral,
+como clareza, inteligibilidade e cumprimento da tarefa.
+
+Não alegue que a autoavaliação substitui uma avaliação
+real da pronúncia por um falante ou avaliador qualificado.
+
+## 10. Exercícios gerais
+
+Inclua atividades variadas para consolidar o conteúdo.
+
+Não utilize apenas múltipla escolha.
+
+Misture reconhecimento, a
