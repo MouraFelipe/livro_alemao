@@ -1218,4 +1218,11 @@ por alguém que está aprendendo alemão sozinho.
 [ ] As quatro habilidades são trabalhadas.
 [ ] A metodologia de estudo está incluída.
 [ ] Os exercícios possuem gabaritos.
-[ ] Os capítulos possuem controle de continuid
+[ ] Os capítulos possuem controle de continuidade.
+[ ] Os apêndices estão organizados.
+[ ] A IA deve revisar o conteúdo antes de entregar.
+[ ] O livro é produzido capítulo por capítulo.
+[ ] O capítulo seguinte depende de autorização do estudante.
+
+FIM DO PROMPT.
+```
