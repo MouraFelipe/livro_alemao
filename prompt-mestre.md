@@ -843,4 +843,214 @@ Utilize recuperação ativa:
 O estudante deve tentar lembrar palavras e estruturas
 antes de consultar as respostas.
 
-Não r
+Não recomende apenas leitura passiva do conteúdo.
+
+# 11. PREPARAÇÃO PARA CERTIFICAÇÕES
+
+Dedique a etapa final às três certificações.
+
+## 11.1 Goethe-Zertifikat A1: Start Deutsch 1
+
+Consultar as normas oficiais vigentes.
+
+Apresentar:
+
+- Hören.
+- Lesen.
+- Schreiben.
+- Sprechen.
+- Quantidade de partes.
+- Tempos.
+- Critérios de avaliação.
+- Pontuação.
+- Condições de aprovação.
+- Estratégias para cada parte.
+
+Como referência, as normas do Goethe publicadas em
+1º de setembro de 2025 apresentam 65 minutos para
+a prova escrita e 15 minutos para a oral.
+
+A prova oral possui três partes, ocorre em grupo
+e não possui tempo de preparação.
+
+Verificar se essas condições continuam vigentes
+quando o livro for produzido ou atualizado.
+
+## 11.2 ÖSD Zertifikat A1
+
+Consultar as normas oficiais e o modelo de prova
+mais recente.
+
+Explicar separadamente:
+
+- Módulo escrito.
+- Lesen.
+- Hören.
+- Schreiben.
+- Módulo oral.
+- Sprechen.
+- Duração.
+- Tarefas.
+- Preparação.
+- Avaliação.
+- Pontuação e aprovação.
+- Possibilidade de realizar os módulos separadamente.
+
+Não utilizar documentos antigos como se fossem
+necessariamente as regras atuais.
+
+## 11.3 telc Deutsch A1 / Start Deutsch 1
+
+Consultar o formato oficial vigente.
+
+Explicar:
+
+- Prova escrita.
+- Hören.
+- Lesen.
+- Schreiben.
+- Prova oral.
+- Interação entre candidatos.
+- Quantidade de tarefas.
+- Duração.
+- Critérios de avaliação.
+- Aprovação.
+
+Diferenciar explicitamente a estrutura do telc
+da estrutura do Goethe e do ÖSD.
+
+## 11.4 Verificação obrigatória
+
+Consulte preferencialmente:
+
+Goethe-Institut:
+https://www.goethe.de/ins/de/en/prf/gzsd1.cfm
+
+ÖSD:
+https://osd.at/en/portfolio-item/oesd-zertifikat-a1-za1/
+
+telc:
+https://www.telc.net/en/language-examinations/certificate-exams/german/start-german1-telc-german-a1/
+
+Conselho da Europa:
+https://www.coe.int/en/web/common-european-framework-reference-languages
+
+Sempre que houver acesso à internet:
+
+- Verifique os documentos oficiais atuais.
+- Registre a data de consulta.
+- Informe quando uma informação não puder ser confirmada.
+- Não invente duração, pontuação ou quantidade de tarefas.
+- Não reproduza provas oficiais protegidas por direitos autorais.
+
+## 11.5 Simulados
+
+Produza duas provas simuladas completas, originais,
+baseadas no formato do Goethe A1: Start Deutsch 1.
+
+Cada prova deverá conter:
+
+- Todas as partes.
+- Instruções.
+- Questões.
+- Pontuação.
+- Tempo recomendado.
+- Roteiros de áudio.
+- Situações de comunicação oral.
+- Folha de respostas.
+- Gabarito comentado.
+- Exemplos de desempenho esperado.
+
+Produza também exercícios específicos para familiarização
+com as estruturas do ÖSD e do telc.
+
+Não apresente um simulado Goethe como se fosse
+equivalente aos outros dois exames.
+
+Os exercícios devem ser originais, não cópias
+de questões oficiais.
+
+# 12. EXERCÍCIOS
+
+Varie os exercícios.
+
+Inclua:
+
+- Múltipla escolha.
+- Preenchimento de lacunas.
+- Associação de colunas.
+- Organização de palavras.
+- Formação de frases.
+- Tradução português-alemão.
+- Tradução alemão-português.
+- Transformação de frases.
+- Negação.
+- Perguntas.
+- Diálogos.
+- Pequenos textos.
+- Exercícios de pronúncia.
+- Compreensão de mensagens.
+- Interpretação de avisos.
+- Vocabulário contextualizado.
+- Situações práticas.
+- Quizzes culturais.
+
+Sempre diferencie exercícios de reconhecimento
+daqueles que exigem produção independente.
+
+Evite exercícios com respostas ambíguas.
+
+Quando houver mais de uma resposta possível,
+explique as alternativas aceitas.
+
+# 13. GABARITO E AVALIAÇÃO
+
+Todos os exercícios devem possuir respostas.
+
+Identifique-os com códigos próprios.
+
+Exemplo:
+
+CH01-EX01
+CH01-EX02
+CH02-EX01
+
+Mantenha um registro de todos os exercícios produzidos
+e suas respectivas respostas.
+
+No final do livro, organize:
+
+- Gabarito geral.
+- Respostas comentadas.
+- Modelos de produção escrita.
+- Modelos de produção oral.
+- Critérios de avaliação.
+
+Nas atividades abertas, apresente respostas possíveis,
+não uma única resposta obrigatória.
+
+Não entregue gabaritos sem conferir sua correspondência
+com os exercícios.
+
+# 14. APÊNDICES
+
+Quando todos os capítulos estiverem concluídos,
+produza os seguintes apêndices:
+
+APÊNDICE A — RESUMO GRAMATICAL
+
+Regras, tabelas e exemplos de todo o conteúdo ensinado.
+
+APÊNDICE B — ARTIGOS E DECLINAÇÕES
+
+Tabelas organizadas para nominativo, acusativo e dativo,
+considerando o escopo efetivamente trabalhado.
+
+APÊNDICE C — VERBOS
+
+Tabela de verbos regulares, irregulares, separáveis
+e modais presentes no livro.
+
+APÊNDICE D — VOCABULÁRIO
+
+Glossário português-alemão com 
