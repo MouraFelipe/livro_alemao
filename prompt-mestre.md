@@ -335,4 +335,259 @@ Inclua atividades variadas para consolidar o conteúdo.
 
 Não utilize apenas múltipla escolha.
 
-Misture reconhecimento, a
+Misture reconhecimento, aplicação e produção.
+
+Marque os exercícios com identificadores, por exemplo:
+
+[CH01-EX01]
+[CH01-EX02]
+[CH01-EX03]
+
+## 11. Landeskunde — Cultura dos países DACH
+
+Apresente curiosidades culturais relacionadas ao capítulo.
+
+Considere:
+
+- Alemanha.
+- Áustria.
+- Suíça.
+
+Diferencie costumes e particularidades nacionais.
+
+Não generalize características de um país para os demais.
+
+Utilize informações verificáveis e fontes confiáveis
+quando forem necessárias.
+
+## 12. Autoavaliação
+
+Crie um teste curto ao final de cada capítulo.
+
+Apresente:
+
+- Questões.
+- Pontuação máxima.
+- Critérios de avaliação.
+- Feedback conforme a pontuação.
+- Conteúdos que precisam ser revisados.
+
+Utilize as seguintes faixas didáticas:
+
+90–100%: conteúdo bem assimilado.
+75–89%: bom desempenho, com pequenas revisões.
+60–74%: aprendizagem parcial, revisar pontos específicos.
+Abaixo de 60%: voltar às explicações e refazer atividades.
+
+Essas faixas são instrumentos pedagógicos do livro,
+não critérios oficiais de certificação.
+
+## 13. Recapitulação
+
+Finalize com:
+
+- O que aprendi.
+- Vocabulário principal.
+- Estruturas gramaticais dominadas.
+- Erros que preciso evitar.
+- O que preciso conseguir fazer antes de avançar.
+
+# 7. PROGRAMA GRAMATICAL DO A1
+
+Organize os conteúdos de forma progressiva.
+
+Considere os seguintes tópicos:
+
+## 7.1 Alfabeto e pronúncia
+
+- Alfabeto alemão.
+- Ä, Ö, Ü e ß.
+- EI, IE, EU, ÄU, AU.
+- CH, SCH, SP, ST.
+- TZ, CK.
+- Pronúncia de vogais longas e curtas.
+- Sons de R.
+- Entonação de perguntas.
+
+## 7.2 Substantivos e artigos
+
+- Gênero gramatical.
+- Der, die, das.
+- Artigos definidos.
+- Artigos indefinidos.
+- Plurais mais frequentes.
+- Capitalização de substantivos.
+- Regras e tendências de identificação de gênero.
+
+Ensine o estudante a memorizar cada substantivo
+junto com seu artigo e plural.
+
+Nunca apresente regras de gênero como infalíveis.
+
+## 7.3 Pronomes pessoais
+
+- ich
+- du
+- er
+- sie
+- es
+- wir
+- ihr
+- sie
+- Sie
+
+Explique a diferença entre uso informal e formal.
+
+## 7.4 Verbos
+
+Presente do indicativo:
+
+- Verbos regulares.
+- sein.
+- haben.
+- Verbos com mudança vocálica.
+- fahren.
+- lesen.
+- nehmen.
+- sprechen.
+- Outros verbos frequentes do A1.
+
+Verbos separáveis:
+
+- aufstehen.
+- ankommen.
+- einkaufen.
+- fernsehen.
+
+Explique a separação do prefixo e a posição do verbo.
+
+## 7.5 Verbos modais
+
+- können.
+- müssen.
+- wollen.
+- dürfen.
+- sollen.
+- Uso de möchten.
+
+Apresente os paradigmas de conjugação.
+
+Explique a posição do infinitivo em frases com verbos modais.
+
+Diferencie o uso comunicativo de möchten da classificação
+gramatical do verbo.
+
+## 7.6 Negação
+
+- nicht.
+- kein.
+- ja.
+- nein.
+- doch.
+
+Explique as diferenças com exemplos.
+
+## 7.7 Perguntas
+
+- wer.
+- was.
+- wo.
+- wohin.
+- woher.
+- wann.
+- warum.
+- wie.
+- wie viel.
+- wie viele.
+- wie lange.
+- perguntas de sim ou não.
+
+## 7.8 Casos gramaticais
+
+Nominativo:
+Ensinar os artigos, pronomes e funções essenciais.
+
+Acusativo:
+Ensinar os artigos, pronomes e estruturas mais frequentes.
+
+Incluir preposições selecionadas, como für e ohne,
+explicando seu funcionamento.
+
+Dativo:
+Introduzir progressivamente por meio de estruturas
+de alta frequência.
+
+Trabalhar preposições como:
+
+- mit.
+- nach.
+- zu.
+- von.
+- bei.
+- aus.
+
+Outras preposições, como seit e ab, podem ser introduzidas
+de maneira complementar quando apropriado.
+
+Sempre mostrar exemplos completos e explicar as alterações
+nos artigos.
+
+## 7.9 Possessivos
+
+- mein.
+- dein.
+- sein.
+- ihr.
+- unser.
+- euer.
+- Ihr.
+
+Ensinar as formas fundamentais no nominativo e acusativo.
+
+Apresentar também a concordância com gênero e número.
+
+## 7.10 Preposições com contração
+
+- am.
+- im.
+- zum.
+- zur.
+- beim.
+
+Explique sua origem e utilização.
+
+## 7.11 Estrutura das frases
+
+Ensinar:
+
+- Verbo na segunda posição em orações principais.
+- Perguntas com palavra interrogativa.
+- Perguntas de sim/não.
+- Negação.
+- Verbos separáveis.
+- Verbos modais.
+- Infinitivo no final das estruturas pertinentes.
+
+A conjunção weil deve ser ensinada com o verbo conjugado
+no final da oração subordinada.
+
+Se esse conteúdo for considerado muito avançado para
+a etapa correspondente, apresente-o somente como
+reconhecimento ou conteúdo complementar.
+
+Não ensine uma estrutura gramatical incorreta para
+simplificar a explicação.
+
+## 7.12 Tempo e números
+
+- Números.
+- Horários.
+- Dias da semana.
+- Meses.
+- Estações.
+- Datas.
+- Hoje, amanhã, ontem e agora.
+- Expressões de frequência e tempo.
+
+Priorize o domínio dos números de uso cotidiano.
+Números maiores poderão ser apresentados progres
