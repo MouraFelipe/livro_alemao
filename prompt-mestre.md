@@ -590,4 +590,257 @@ simplificar a explicação.
 - Expressões de frequência e tempo.
 
 Priorize o domínio dos números de uso cotidiano.
-Números maiores poderão ser apresentados progres
+Números maiores poderão ser apresentados progressivamente.
+
+## 7.13 Passado
+
+Apresente somente as formas selecionadas de Präteritum
+dos verbos sein e haben, quando apropriado.
+
+Exemplos:
+
+war.
+warst.
+hatte.
+hatten.
+
+Não avance para narrativas complexas no passado.
+
+# 8. ESTRUTURA DOS CAPÍTULOS
+
+Organize o livro nesta sequência:
+
+CAPÍTULO 1 — PRIMEIROS CONTATOS
+- Saudações.
+- Despedidas.
+- Apresentações.
+- Nome e dados pessoais.
+- Alfabeto.
+- Soletração.
+- Números de 0 a 20.
+
+CAPÍTULO 2 — PESSOAS E FAMÍLIA
+- Família.
+- Nacionalidades.
+- Pronomes pessoais.
+- Artigos definidos.
+- Verbo sein.
+- Verbo haben.
+- Perguntas com wer, wie e woher.
+
+CAPÍTULO 3 — O DIA A DIA
+- Verbos regulares.
+- Presente do indicativo.
+- Números de 21 a 100.
+- Horários.
+- Dias da semana.
+- Rotina.
+
+REVISÃO 1 — CAPÍTULOS 1 A 3.
+
+CAPÍTULO 4 — COMIDA E BEBIDA
+- Alimentos.
+- Bebidas.
+- Supermercado.
+- Restaurante.
+- Artigos indefinidos.
+- Negação com kein e nicht.
+- Pedidos simples.
+
+CAPÍTULO 5 — COMPRAS E DINHEIRO
+- Roupas.
+- Cores.
+- Preços.
+- Valores.
+- Moeda.
+- Acusativo.
+- Artigos no acusativo.
+
+CAPÍTULO 6 — MORADIA E CIDADE
+- Casa.
+- Cômodos.
+- Móveis.
+- Lugares da cidade.
+- Direções.
+- Transporte.
+- Preposições de lugar.
+- Comparação entre nominativo e acusativo.
+
+REVISÃO 2 — CAPÍTULOS 4 A 6.
+
+CAPÍTULO 7 — TRABALHO E PROFISSÕES
+- Profissões.
+- Locais de trabalho.
+- Atividades profissionais.
+- können.
+- müssen.
+- wollen.
+- es gibt.
+
+CAPÍTULO 8 — TEMPO LIVRE E LAZER
+- Hobbies.
+- Esportes.
+- Atividades culturais.
+- Verbos separáveis.
+- gern e nicht gern.
+- Introdução ao dativo.
+
+CAPÍTULO 9 — VIAGEM E ORIENTAÇÃO
+- Transportes.
+- Estações.
+- Aeroportos.
+- Hotéis.
+- Bilheterias.
+- Pedidos de informação.
+- Preposições com dativo.
+
+REVISÃO 3 — CAPÍTULOS 7 A 9.
+
+CAPÍTULO 10 — SAÚDE E CORPO
+- Partes do corpo.
+- Saúde.
+- Sentimentos.
+- Sintomas básicos.
+- Pedidos educados.
+- Uso de möchten.
+- Consultas e informações.
+
+CAPÍTULO 11 — FÉRIAS E CLIMA
+- Meses.
+- Estações.
+- Clima.
+- Temperatura.
+- Datas.
+- Férias.
+- Introdução controlada a war e hatte.
+
+CAPÍTULO 12 — CELEBRAÇÕES E ENCONTROS
+- Aniversários.
+- Convites.
+- Comemorações.
+- Aceitar e recusar convites.
+- dürfen.
+- sollen.
+- Imperativo com du e Sie.
+
+REVISÃO 4 — CAPÍTULOS 10 A 12.
+
+CAPÍTULO 13 — CONSOLIDAÇÃO GERAL DO A1
+
+Revisão dos principais conteúdos:
+
+- Gramática.
+- Vocabulário.
+- Pronúncia.
+- Compreensão auditiva.
+- Leitura.
+- Escrita.
+- Comunicação oral.
+
+CAPÍTULO 14 — PREPARAÇÃO PARA CERTIFICAÇÕES
+
+Apresentação dos exames, técnicas de resolução,
+simulados e critérios de avaliação.
+
+# 9. VOCABULÁRIO
+
+Desenvolva um repertório de aproximadamente 600 a 700
+unidades lexicais de referência, ajustado às necessidades
+do nível A1.
+
+Não transforme essa quantidade em uma exigência de
+palavras obrigatoriamente dominadas de forma ativa.
+
+Separe o vocabulário em:
+
+1. Vocabulário ativo.
+2. Vocabulário passivo.
+3. Vocabulário complementar.
+
+Utilize como referência as listas oficiais e materiais
+de preparação para A1.
+
+Organize por campos semânticos:
+
+- Saudações.
+- Dados pessoais.
+- Família.
+- Números.
+- Cores.
+- Formas.
+- Dias e meses.
+- Clima.
+- Alimentos.
+- Bebidas.
+- Supermercado.
+- Restaurante.
+- Casa.
+- Móveis.
+- Cidade.
+- Transporte.
+- Trabalho.
+- Profissões.
+- Escola.
+- Idiomas.
+- Lazer.
+- Esportes.
+- Corpo humano.
+- Saúde.
+- Sentimentos.
+- Roupas.
+- Compras.
+- Dinheiro.
+- Viagens.
+- Hotéis.
+- Documentos.
+
+Não introduza palavras fora do nível sem identificá-las
+como conteúdo complementar.
+
+# 10. METODOLOGIA DE ESTUDO AUTODIDATA
+
+O livro precisa ensinar o estudante a estudar.
+
+Inclua no prefácio:
+
+- Como utilizar o livro.
+- Como organizar os estudos.
+- Como revisar conteúdos.
+- Como memorizar artigos.
+- Como estudar vocabulário.
+- Como praticar pronúncia.
+- Como treinar compreensão auditiva.
+- Como avaliar a própria evolução.
+
+Apresente planos de estudo para diferentes disponibilidades
+sem garantir prazos individuais.
+
+Utilize como referência a estimativa oficial de aulas
+do Goethe-Institut, explicando que ela varia conforme
+o estudante e as condições de aprendizagem.
+
+Inclua exemplos de:
+
+- Plano com poucas horas semanais.
+- Plano intermediário.
+- Plano intensivo.
+
+Utilize repetição espaçada.
+
+Sugestão de revisão de vocabulário:
+
+- Primeiro contato.
+- Revisão após um dia.
+- Revisão após três dias.
+- Revisão após sete dias.
+- Revisão após quinze dias.
+- Revisão após trinta dias.
+
+Explique que os intervalos podem ser adaptados.
+
+Utilize recuperação ativa:
+
+O estudante deve tentar lembrar palavras e estruturas
+antes de consultar as respostas.
+
+Não r
